@@ -108,8 +108,8 @@ export async function onRequestGet<PagesFunction>(context: EventContext<Env, str
 
         // Parse query parameters
         const url = new URL(context.request.url);
-        const pageOffset = parseInt(url.searchParams.get('pageOffset') || '0');
-        const pageSize = Math.min(parseInt(url.searchParams.get('pageSize') || '100'), 1000);
+        const pageOffset = Math.max(0, parseInt(url.searchParams.get('pageOffset') || '0', 10) || 0);
+        const pageSize = Math.min(Math.max(1, parseInt(url.searchParams.get('pageSize') || '100', 10) || 100), 1000);
         const idType = url.searchParams.get('idType');
         const idValue = url.searchParams.get('idValue');
 
