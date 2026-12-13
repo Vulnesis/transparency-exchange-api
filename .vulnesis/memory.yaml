@@ -1,0 +1,38 @@
+version: "1"
+suppressions:
+  - uuid: 686e6417-0558-45b1-8591-1147e4e9876a
+    rule_id: LICENSE:copyleft-in-production:github-actions:vulnesis/cli/bom-enrich@v0.2.5
+    category: license
+    type: risk_accepted
+    reason: Vulnesis/cli is our own AGPL CLI, run as a CI action against this repo; it is not linked into or distributed with what this repo ships
+    repository_full_name: Vulnesis/transparency-exchange-api
+    created_at: 1797129603
+    is_active: true
+    origin: cli
+  - uuid: 48455461-f3ff-4adf-8e94-6874dfeeddbc
+    rule_id: LICENSE:copyleft-in-production:github-actions:vulnesis/cli/sca/yarn@v0.2.5
+    category: license
+    type: risk_accepted
+    reason: Vulnesis/cli is our own AGPL CLI, run as a CI action against this repo; it is not linked into or distributed with what this repo ships
+    repository_full_name: Vulnesis/transparency-exchange-api
+    created_at: 1797129603
+    is_active: true
+    origin: cli
+  - uuid: 4a4a6faf-6615-4b6d-b89f-af5ba2c4bf83
+    rule_id: LICENSE:copyleft-in-production:github-actions:vulnesis/cli/sast/javascript@v0.2.5
+    category: license
+    type: risk_accepted
+    reason: Vulnesis/cli is our own AGPL CLI, run as a CI action against this repo; it is not linked into or distributed with what this repo ships
+    repository_full_name: Vulnesis/transparency-exchange-api
+    created_at: 1797129603
+    is_active: true
+    origin: cli
+  - uuid: 6ffc1d76-cb6b-4485-b576-6984d390ee8b
+    rule_id: LICENSE:unknown-license:npm:@microsoft/eslint-formatter-sarif@
+    category: license
+    type: risk_accepted
+    reason: 'Resolved by hand: MIT (npm registry license field). Installed unpinned by the generated vulnesis-scanners.yml eslint job for CI only, so no version is recorded'
+    repository_full_name: Vulnesis/transparency-exchange-api
+    created_at: 1797129603
+    is_active: true
+    origin: cli
